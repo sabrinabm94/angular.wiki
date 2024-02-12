@@ -92,8 +92,7 @@ Um componente só pode estar registrado dentro de um módulo.
 ## Pipes
 
 ## Life cycle hooks
-
-![Captura de Tela 2023-04-17 às 15.55.08.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/53f8641f-3c03-410f-9d45-30b0c58d1293/Captura_de_Tela_2023-04-17_as_15.55.08.png)
+![life](https://github.com/sabrinabm94/angular/assets/17547039/1a855235-a851-43f5-9be3-70be06b8a34f)
 
 changes in angular: timeout, intervals, button clicks, select value change, input keybords, api calls…
 
