@@ -1,8 +1,18 @@
 # Conceitos
 
-O angular é um framework de javascript que usa componentes e directivas para construir uma aplicação web.
+O angular é um framework open source de javascript que usa componentes e directivas para construir uma aplicação web. É construido inteiramente em typescript e foi desenvolvido para trabalhar com SPAs (single page applications) em ambientes multiplataforma (web, desktop e mobile). É mantido pelo Google.
+Single pages applications são aplicações que carregam somente uma vez e as interações do usuário não farão a página ser carregada.
 
 A arquitetura do Angular é conhecida como MVVM: Model - View - ViewModel permitindo que a view e os componentes possam ser separados da lógica de negócio, ficando por responsabilidade da ViewModel que atua nas informações dos modelos e envia as informações para serem renderizadas pela View.
+
+## Por que usar o Angular?
+Ele adiciona interatividade para as páginas web, trazendo estrutura, consistência, escalabilidade e manutenibilidade.
+
+## Funcionalidades
+* Document Object Model (DOM)
+* Typescript
+* Data binding
+* Testing
 
 ## Componentes
 
