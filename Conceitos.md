@@ -13,6 +13,11 @@ Ele adiciona interatividade para as páginas web, trazendo estrutura, consistên
 * Data binding
 * Testing
 
+### DOM
+Trata um documento html como se fosse uma árvore de nódulos que representa objetos do documento.
+
+Cada vez que tem uma alteração no html o seu DOM será atualizado pois a estrutura de nódulos correspondente aquele html deverá ser atualizado.
+
 # Arquitetura
 A arquitetura do Angular é conhecida como MVVM: Model - View - ViewModel permitindo que a view e os componentes possam ser separados da lógica de negócio, ficando por responsabilidade da ViewModel que atua nas informações dos modelos e envia as informações para serem renderizadas pela View.
 
@@ -159,3 +164,7 @@ export class AppComponent implements AfterViewInit {
 ```
 
 ### ContentChild/ContentChildren
+
+
+# Referências
+https://www.youtube.com/watch?v=iZ1mlcCkY8A
